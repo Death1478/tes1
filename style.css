@@ -4,8 +4,12 @@ body {
   display: flex;
   flex-direction: column;
   background-color: rgb(151, 151, 151);
-background: #002398;
-background: linear-gradient(150deg, rgba(0, 35, 152, 1) 0%, rgba(0, 0, 0, 0.85) 25%);
+  background: #002398;
+  background: linear-gradient(
+    150deg,
+    rgba(0, 35, 152, 1) 0%,
+    rgba(0, 0, 0, 0.85) 25%
+  );
 }
 
 /* Header */
@@ -41,6 +45,7 @@ nav ul {
   /* border: 1px solid blue; */
   width: 100%;
   display: flex;
+  justify-content: space-between;
   align-items: center;
   margin: 20px 120px;
 }
@@ -148,8 +153,12 @@ nav ul a {
   aspect-ratio: 1 / 1;
   border-radius: 50%;
 
-background: #000000;
-background: linear-gradient(180deg, rgba(0, 0, 0, 1) 9%, rgba(0, 35, 152, 0.79) 29%);
+  background: #000000;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 1) 9%,
+    rgba(0, 35, 152, 0.79) 29%
+  );
 }
 
 /* Content */
